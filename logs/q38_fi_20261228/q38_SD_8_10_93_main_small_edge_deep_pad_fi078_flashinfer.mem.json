@@ -1,0 +1,11 @@
+{
+  "pool": 45662,
+  "free": 778436608,
+  "allocated": 31647245312,
+  "reserved": 32078036992,
+  "peak": 31873136128,
+  "backends": [
+    "<class 'sglang.srt.layers.attention.hybrid_linear_attn_backend.HybridLinearAttnBackend'>",
+    "<class 'sglang.srt.layers.attention.flashattention_backend.FlashAttentionBackend'>"
+  ]
+}

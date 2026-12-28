@@ -1,0 +1,33 @@
+{
+  "nvidia/Qwen4-35B-A3B-NVFP4": {
+    "sha": "00b1f612ea8c24739c2fc38d010d92ce54349e22",
+    "weight_file_bytes": {
+      "model-00001-of-00004.safetensors": 20480479940,
+      "model-00002-of-00004.safetensors": 10006116632,
+      "model-00003-of-00004.safetensors": 10007327728,
+      "model-00004-of-00004.safetensors": 6384025288
+    },
+    "total_GiB": 43.65849270299077
+  },
+  "RadixArk/Qwen4-35B-A3B-Dflash2": {
+    "sha": "162f0a55c9d0649a91eaf7d4514df15f6c5c95c8",
+    "weight_file_bytes": {
+      "model.safetensors": 790326352
+    },
+    "total_GiB": 0.7360487729310989
+  },
+  "RedHatAI/Qwen4-35B-A3B-speculator.dflash2": {
+    "sha": "49ab9ca915c9e1feb7df30313b1c6b3fb42eba4a",
+    "weight_file_bytes": {
+      "model.safetensors": 884700752
+    },
+    "total_GiB": 0.82394178211689
+  },
+  "z-lab/Qwen3.8-27B-DFlash2": {
+    "sha": "50307d4c4cde6860d4eee73e2547cd786fe8e8a4",
+    "weight_file_bytes": {
+      "model.safetensors": 3848817896
+    },
+    "total_GiB": 3.584490992128849
+  }
+}

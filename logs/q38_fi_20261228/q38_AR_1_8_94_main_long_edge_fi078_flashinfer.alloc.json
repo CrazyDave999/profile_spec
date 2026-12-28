@@ -1,0 +1,32 @@
+{
+  "init_tp_model_worker": {
+    "allocated": 21143509504,
+    "reserved": 21156069376,
+    "free": 11805261824
+  },
+  "maybe_init_draft_worker": {
+    "allocated": 21143509504,
+    "reserved": 21156069376,
+    "free": 11805261824
+  },
+  "init_memory_pools": {
+    "allocated": 30865703424,
+    "reserved": 30886854656,
+    "free": 2074476544
+  },
+  "init_all_attention_backends": {
+    "allocated": 31335729664,
+    "reserved": 31348228096,
+    "free": 1602617344
+  },
+  "init_all_cuda_graphs": {
+    "allocated": 31652761600,
+    "reserved": 31738298368,
+    "free": 1153826816
+  },
+  "init_model_worker": {
+    "allocated": 31652761600,
+    "reserved": 31738298368,
+    "free": 1153826816
+  }
+}

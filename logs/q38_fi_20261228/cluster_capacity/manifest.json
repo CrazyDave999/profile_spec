@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "logs/q38_fi_20261228/summary.csv": "85cf4e8ef460c1053dcf1301a301c9979cd3cf47ae162f54ca792f4351ee466b",
+    "logs/q38_fi_20261228/plotted.csv": "89dad1397ebd066a3d9c963f2e1b3ac3113f849a010a88eb65cee3cffac9da34",
+    "scripts/analysis/q38_cluster_capacity.py": "567ed2ab0224ed347461e34d06f3d6f7d81dea51008e8c39a5dfabc578d3dad8",
+    "scripts/analysis/q38_pool_bounds.py": "d8753c496643a6ab3d45eee09a00186ff3e228a090bd81ae8e93f609cbb93cd9",
+    "scripts/analysis/sync_pool_sim.py": "8af783e19c14974c46d07f57e30caa9b6b6164a49a50b99aa85eb1b978d39a22"
+  },
+  "ideal": "Independent peak rates, one draft per verify, steady committed length from best native SD, TP1. No overhead. Enumerate positive allocations G=2..128. Gains against G times native SD, conditional on tau.",
+  "finite": "Same rates with linear interpolation in ms. Slots equal largest observed role BS, one active round per resident. Bound uses GPU service and request occupancy dual grid in sync_pool_sim.upper. No early draft.",
+  "simulation": "G=8,72 D=1..G-1. Zero transfer, no prefill/jitter/arrival model, saturated persistent requests, fixed packed KV owners, per-target cohorts with randomized initial phase, work-conserving immediate batching. Only verify completion count used, not synthetic token counter. No scheduling optimization.",
+  "warm_ms": 1000,
+  "duration_ms": 5000,
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "command": [
+    "scripts/analysis/q38_cluster_capacity.py"
+  ]
+}

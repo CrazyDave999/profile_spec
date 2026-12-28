@@ -1,0 +1,550 @@
+{
+  "models": {
+    "q38-nvfp4": {
+      "snapshot": "/home/qhhu/.cache/huggingface/hub/models--nvidia--Qwen3.8-27B-NVFP4/snapshots/482ca0f3832238542f8f5295dde86b5f22711d80",
+      "config_sha": "71fa01bb64de20971045cd82a82c0ebb25a54e1b0a3f09ef23cf5479e9c54df8",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "text": {
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "attn_output_gate": true,
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "full_attention_interval": 4,
+        "head_dim": 256,
+        "hidden_act": "silu",
+        "hidden_size": 5120,
+        "initializer_range": 0.02,
+        "intermediate_size": 17408,
+        "layer_types": [
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention",
+          "linear_attention",
+          "linear_attention",
+          "linear_attention",
+          "full_attention"
+        ],
+        "linear_conv_kernel_dim": 4,
+        "linear_key_head_dim": 128,
+        "linear_num_key_heads": 16,
+        "linear_num_value_heads": 48,
+        "linear_value_head_dim": 128,
+        "mamba_ssm_dtype": "float32",
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "mtp_use_dedicated_embeddings": false,
+        "num_attention_heads": 24,
+        "num_hidden_layers": 64,
+        "num_key_value_heads": 4,
+        "output_gate_type": "swish",
+        "pad_token_id": null,
+        "partial_rotary_factor": 0.25,
+        "rms_norm_eps": 1e-06,
+        "rope_parameters": {
+          "mrope_interleaved": true,
+          "mrope_section": [
+            11,
+            11,
+            10
+          ],
+          "partial_rotary_factor": 0.25,
+          "rope_theta": 10000000,
+          "rope_type": "default"
+        },
+        "tie_word_embeddings": false,
+        "use_cache": true,
+        "vocab_size": 248320
+      },
+      "weights": {
+        "model-00001-of-00003.safetensors": "7d0fd155118901373eb0fd13ed3aae68f95be747bc205be72ebc41739c25ee80",
+        "model-00002-of-00003.safetensors": "98a7e9486baa860c792c9463a770cb9d017696bdd17606300a5b9334149f4c27",
+        "model-00003-of-00003.safetensors": "0506ad35dc21469708e7813bd76c592cef08bd0317b4a1fe899745ebe2435271"
+      },
+      "quantized_projection_counts": {
+        "out_proj_FP8": 48,
+        "in_proj_qkv_FP8": 48,
+        "in_proj_z_FP8": 48,
+        "gate_proj_NVFP4": 64,
+        "up_proj_NVFP4": 64,
+        "down_proj_NVFP4": 64,
+        "q_proj_FP8": 16,
+        "k_proj_FP8": 16,
+        "v_proj_FP8": 16,
+        "o_proj_FP8": 16
+      }
+    },
+    "dflash2-q38": {
+      "snapshot": "/home/qhhu/.cache/huggingface/hub/models--z-lab--Qwen3.8-27B-DFlash2/snapshots/50307d4c4cde6860d4eee73e2547cd786fe8e8a4",
+      "config_sha": "873e3556509b0da06e29654ba00d4944888d4b5e8a33afde25f7eb27d321e980",
+      "architecture": [
+        "DFlash2DraftModel"
+      ],
+      "text": {
+        "architectures": [
+          "DFlash2DraftModel"
+        ],
+        "attention_bias": false,
+        "attention_dropout": 0.0,
+        "bos_token_id": null,
+        "is_causal": false,
+        "dflash_config": {
+          "block_size": 8,
+          "conv_group_size": 16,
+          "conv_kernel_size": 2,
+          "mask_token_id": 248070,
+          "selector_rank": 256,
+          "selector_top_k": 16,
+          "target_layer_ids": [
+            5,
+            19,
+            33,
+            47,
+            61
+          ]
+        },
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "head_dim": 128,
+        "hidden_act": "silu",
+        "hidden_size": 5120,
+        "initializer_range": 0.02,
+        "intermediate_size": 17408,
+        "layer_types": [
+          "sliding_attention",
+          "sliding_attention",
+          "sliding_attention",
+          "sliding_attention",
+          "sliding_attention"
+        ],
+        "max_position_embeddings": 262144,
+        "max_window_layers": 5,
+        "model_type": "qwen3",
+        "num_attention_heads": 32,
+        "num_hidden_layers": 5,
+        "num_key_value_heads": 8,
+        "num_target_layers": 64,
+        "pad_token_id": 248044,
+        "rms_norm_eps": 1e-06,
+        "rope_parameters": {
+          "rope_theta": 10000000,
+          "rope_type": "default"
+        },
+        "sliding_window": 2048,
+        "tie_word_embeddings": false,
+        "transformers_version": "5.15.0",
+        "use_cache": true,
+        "use_sliding_window": true,
+        "vocab_size": 248320
+      },
+      "weights": {
+        "model.safetensors": "67fc76d68dc5a9415511a4f394ef744d67510cd20e93b37cc2cc7d28e4bab65c"
+      },
+      "parameters": {
+        "candidate_selector": 128450560,
+        "fc": 131072000,
+        "hidden_norm": 5120,
+        "layers": 1664871680,
+        "norm": 5120
+      },
+      "total": 1924404480
+    }
+  },
+  "runs": {
+    "q38_AR_1_12_92_main_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "f4441b49f9e098d509b187c14bfbaa4ed501b36bbbce7f1f40c279724bfacf79",
+      "backend": [
+        "[2026-12-28 04:25:17 PID3379757] Load weight end. elapsed=4.70 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:25:19 PID3379757] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_AR_1_13_94_main_short_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "e8e3bedc7f7f08e6398d7045f1286a0871a41d4ac17d2d0b065d6c3b6e58404f",
+      "backend": [
+        "[2026-12-28 04:35:00 PID3392461] Load weight end. elapsed=4.89 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:35:01 PID3392461] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_AR_1_22_94_main_small_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "9a7453d02cc0f66dd846d2669b98b70536b003fe011f28c5a9c0efebc0200313",
+      "backend": [
+        "[2026-12-28 04:30:09 PID3385485] Load weight end. elapsed=4.71 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:30:11 PID3385485] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_AR_1_41_94_main_one_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "76b284ce99f8266ef2148c06d576d4c2295fa29d299af5a728e5dafab61867cf",
+      "backend": [
+        "[2026-12-28 04:37:35 PID3395920] Load weight end. elapsed=4.82 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:37:36 PID3395920] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_AR_1_4_94_main_xl_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "b4d2b0d1cf87f45dc26ad12b8a0127ce4bda9d7ea122276c7f3746e4116b23a2",
+      "backend": [
+        "[2026-12-28 04:41:23 PID3400823] Load weight end. elapsed=4.87 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:41:25 PID3400823] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_AR_1_8_94_main_long_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "dddf0b10f2e15e717c509dbce85fce25ef8d52955974ec8656127fee8007fb4d",
+      "backend": [
+        "[2026-12-28 04:32:39 PID3389394] Load weight end. elapsed=4.73 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:32:41 PID3389394] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_D_8_128_86_main_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "3df8aff708736565e5defb38621083843b4399302c7514dd4586d2bdadd8e60d",
+      "backend": [
+        "[2026-12-28 04:27:40] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:27:48 PID3382631] Load weight end. elapsed=4.71 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:27:50 PID3382631] Load weight end. elapsed=0.45 s, type=DFlash2DraftModel, avail mem=23.76 GB, mem usage=3.65 GB.",
+        "[2026-12-28 04:27:50 PID3382631] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:27:51 PID3382631] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 129 req_to_token rows, draft pool 265354 rows."
+      ]
+    },
+    "q38_D_8_128_86_main_wide_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "6b1e24cfa9279e3e9f5e1b6329570e9d375c3f5311b174f1c2ab96feb50f0581",
+      "backend": [
+        "[2026-12-28 04:42:52] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:43:00 PID3403509] Load weight end. elapsed=4.81 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:43:02 PID3403509] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=23.74 GB, mem usage=3.67 GB.",
+        "[2026-12-28 04:43:02 PID3403509] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:43:03 PID3403509] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 129 req_to_token rows, draft pool 265354 rows."
+      ]
+    },
+    "q38_D_8_416_86_main_high_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "6491e640f50929c3f81e9f6b98cc936b60f7c6ec70718d7096a4187bcefe2bc5",
+      "backend": [
+        "[2026-12-28 04:39:55] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:40:03 PID3398842] Load weight end. elapsed=5.00 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:40:06 PID3398842] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=23.76 GB, mem usage=3.65 GB.",
+        "[2026-12-28 04:40:06 PID3398842] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:40:07 PID3398842] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 417 req_to_token rows, draft pool 857770 rows."
+      ]
+    },
+    "q38_D_8_416_86_main_wide_high_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "f746e4e644df2d3bf2bc860f30c878ff18c20492613e092326f1008b9165d20b",
+      "backend": [
+        "[2026-12-28 04:43:39] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:43:48 PID3404729] Load weight end. elapsed=5.06 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:43:50 PID3404729] Load weight end. elapsed=0.49 s, type=DFlash2DraftModel, avail mem=23.74 GB, mem usage=3.67 GB.",
+        "[2026-12-28 04:43:51 PID3404729] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:43:51 PID3404729] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 417 req_to_token rows, draft pool 857770 rows."
+      ]
+    },
+    "q38_SD_8_10_93_main_small_edge_deep_pad_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "cbd936fc5c285a25b8930213cfe83e83a4c25aa10215efc94ee88541692bbbd6",
+      "backend": [
+        "[2026-12-28 04:40:51] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:41:05 PID3400426] Load weight end. elapsed=4.94 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:41:06 PID3400426] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:41:06 PID3400426] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:41:07 PID3400426] Lossless GDN tuple cache is on: (u, k, g) ring 0.194GB for 11 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:41:07 PID3400426] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 11 req_to_token rows, draft pool 22628 rows.",
+        "[2026-12-28 04:41:07 PID3400426] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_10_93_main_small_fill_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "1b4cc79515cd8b06868e1282164c988cdbd9d41167442502410d7746bbf08533",
+      "backend": [
+        "[2026-12-28 04:28:19] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:28:33 PID3383643] Load weight end. elapsed=4.71 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:28:34 PID3383643] Load weight end. elapsed=0.45 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:28:34 PID3383643] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:28:34 PID3383643] Lossless GDN tuple cache is on: (u, k, g) ring 0.194GB for 11 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:28:35 PID3383643] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 11 req_to_token rows, draft pool 22628 rows.",
+        "[2026-12-28 04:28:35 PID3383643] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_14_93_main_one_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "63d2f154536767d66b4fd24778bc71c512aecffd1d217f7413f2c46f56487ac6",
+      "backend": [
+        "[2026-12-28 04:44:52] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:45:09 PID3406920] Load weight end. elapsed=4.87 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:45:10 PID3406920] Load weight end. elapsed=0.47 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:45:10 PID3406920] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:45:10 PID3406920] Lossless GDN tuple cache is on: (u, k, g) ring 0.265GB for 15 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:45:11 PID3406920] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 15 req_to_token rows, draft pool 30856 rows.",
+        "[2026-12-28 04:45:11 PID3406920] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_15_93_main_one_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "e540d28fbbfd1455af25e4ddc7c811656fece13f7b48cff37d92fbd5b5790c56",
+      "backend": [
+        "[2026-12-28 04:42:21] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:42:36 PID3402873] Load weight end. elapsed=4.95 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:42:37 PID3402873] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:42:37 PID3402873] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:42:37 PID3402873] Lossless GDN tuple cache is on: (u, k, g) ring 0.282GB for 16 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:42:37 PID3402873] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 16 req_to_token rows, draft pool 32913 rows.",
+        "[2026-12-28 04:42:38 PID3402873] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_16_93_main_one_edge_deep_pad_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "c58bcc80736ab439dc1dbf43838b2d0f470367119ee0ff6c2d33d43f8085b428",
+      "backend": [
+        "[2026-12-28 04:43:45] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:44:00 PID3405198] Load weight end. elapsed=4.96 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:44:01 PID3405198] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:44:01 PID3405198] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:44:02 PID3405198] Lossless GDN tuple cache is on: (u, k, g) ring 0.300GB for 17 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:44:02 PID3405198] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 17 req_to_token rows, draft pool 34970 rows.",
+        "[2026-12-28 04:44:02 PID3405198] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_16_93_main_one_edge_pad_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "c513e6a6f64af22740ca23cb4ed95c567238c04432fe7f8b331acab52df96caa",
+      "backend": [
+        "[2026-12-28 04:41:36] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:41:51 PID3401701] Load weight end. elapsed=4.95 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:41:52 PID3401701] Load weight end. elapsed=0.48 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:41:52 PID3401701] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:41:52 PID3401701] Lossless GDN tuple cache is on: (u, k, g) ring 0.300GB for 17 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:41:53 PID3401701] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 17 req_to_token rows, draft pool 34970 rows.",
+        "[2026-12-28 04:41:53 PID3401701] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_16_93_main_one_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "df963ad4f282c850a44c939fb1829db2e8b4ee66b7a76498298f81b33792457c",
+      "backend": [
+        "[2026-12-28 04:35:52] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:36:06 PID3394230] Load weight end. elapsed=4.85 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:36:07 PID3394230] Load weight end. elapsed=0.46 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:36:08 PID3394230] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:36:08 PID3394230] Lossless GDN tuple cache is on: (u, k, g) ring 0.300GB for 17 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:36:08 PID3394230] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 17 req_to_token rows, draft pool 34970 rows.",
+        "[2026-12-28 04:36:08 PID3394230] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_2_93_main_xl_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "dbf833efab060fe72fc034e8e4b9146b6cc1d9408e4c03950bbacdd2d6d65e25",
+      "backend": [
+        "[2026-12-28 04:39:21] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:39:40] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:39:56 PID3398697] Load weight end. elapsed=5.05 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:39:57 PID3398697] Load weight end. elapsed=0.49 s, type=DFlash2DraftModel, avail mem=7.27 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:39:57 PID3398697] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:39:58 PID3398697] Lossless GDN tuple cache is on: (u, k, g) ring 0.053GB for 3 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:39:58 PID3398697] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 3 req_to_token rows, draft pool 6172 rows.",
+        "[2026-12-28 04:39:58 PID3398697] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_4_94_main_long_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "f4f8ded071c23ff7aae2191f8fc7165e699b1ffb6b7713d8ff251e1dc99dfb8c",
+      "backend": [
+        "[2026-12-28 04:31:13] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:31:27 PID3387624] Load weight end. elapsed=4.69 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:31:28 PID3387624] Load weight end. elapsed=0.46 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:31:28 PID3387624] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:31:29 PID3387624] Lossless GDN tuple cache is on: (u, k, g) ring 0.088GB for 5 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:31:29 PID3387624] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 5 req_to_token rows, draft pool 10286 rows.",
+        "[2026-12-28 04:31:29 PID3387624] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_SD_8_6_92_main_fi078_flashinfer": {
+      "launcher_sha": "78b7f7bf522290baa6f1741c2df9f87b5b77be50d374b1a4a1fc1424bb806c8f",
+      "log_sha": "8bdf2689132fae7fbbeb3bcbae38775687fd4cce60a8f573f6900e0973507bd8",
+      "backend": [
+        "[2026-12-28 04:09:04] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:09:29 PID3362877] Load weight end. elapsed=16.25 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:09:31 PID3362877] Load weight end. elapsed=1.57 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:09:31 PID3362877] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:09:32 PID3362877] Lossless GDN tuple cache is on: (u, k, g) ring 0.124GB for 7 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:09:32 PID3362877] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 7 req_to_token rows, draft pool 14400 rows.",
+        "[2026-12-28 04:09:32 PID3362877] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True"
+      ]
+    },
+    "q38_SD_8_7_94_main_short_edge_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "00d3363c69058e0724b6ba12cf059120968aac9470d8dd631b8a3e206a9b067e",
+      "backend": [
+        "[2026-12-28 04:33:19] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:33:33 PID3390809] Load weight end. elapsed=4.86 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:33:35 PID3390809] Load weight end. elapsed=0.46 s, type=DFlash2DraftModel, avail mem=7.29 GB, mem usage=3.71 GB.",
+        "[2026-12-28 04:33:35 PID3390809] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False",
+        "[2026-12-28 04:33:35 PID3390809] Lossless GDN tuple cache is on: (u, k, g) ring 0.141GB for 8 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:33:35 PID3390809] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 8 req_to_token rows, draft pool 16457 rows.",
+        "[2026-12-28 04:33:35 PID3390809] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_12_92_main_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "56b6f0ca671d32f5c89ba0b0560f0a34e2419b2b668f8792f07c618df314f16d",
+      "backend": [
+        "[2026-12-28 04:24:28] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:24:37 PID3378998] Load weight end. elapsed=5.05 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:24:38 PID3378998] Lossless GDN tuple cache is on: (u, k, g) ring 0.229GB for 13 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:24:39 PID3378998] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_13_94_main_short_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "67d950edb89de9cdd99d64653a5d01e84cf55b55e5f94eb45bcf1c65b0233f6b",
+      "backend": [
+        "[2026-12-28 04:34:11] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:34:19 PID3391702] Load weight end. elapsed=4.87 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:34:21 PID3391702] Lossless GDN tuple cache is on: (u, k, g) ring 0.247GB for 14 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:34:22 PID3391702] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_21_94_main_small_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "924b3d0736baff7fab05b3d17349394aff1516f1dace36f2a8daf1f5657fd4ff",
+      "backend": [
+        "[2026-12-28 04:29:23] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:29:30 PID3384885] Load weight end. elapsed=4.69 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:29:32 PID3384885] Lossless GDN tuple cache is on: (u, k, g) ring 0.388GB for 22 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:29:33 PID3384885] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_38_94_main_one_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "56a25f80f8d7e0082b70f2ee3798fe533d0bcd71235c62d0e4275c9da01125a0",
+      "backend": [
+        "[2026-12-28 04:36:44] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:36:52 PID3395153] Load weight end. elapsed=4.86 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:36:54 PID3395153] Lossless GDN tuple cache is on: (u, k, g) ring 0.688GB for 39 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:36:54 PID3395153] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_4_94_main_xl_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "98e2bad764aace35239d7e6092eaa6a1faa75ad521b50244d68d03b20eb5270b",
+      "backend": [
+        "[2026-12-28 04:40:41] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:40:50 PID3399868] Load weight end. elapsed=4.91 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:40:52 PID3399868] Lossless GDN tuple cache is on: (u, k, g) ring 0.088GB for 5 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:40:53 PID3399868] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_8_94_main_long_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "02d35e86194c42b9340548d7c99cefb75fcd053054dfe9e79f33a929b7381126",
+      "backend": [
+        "[2026-12-28 04:31:59] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:32:07 PID3388469] Load weight end. elapsed=4.73 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:32:08 PID3388469] Lossless GDN tuple cache is on: (u, k, g) ring 0.159GB for 9 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:32:09 PID3388469] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    },
+    "q38_T_8_8_94_main_long_repeat_fi078_flashinfer": {
+      "launcher_sha": "4072c49c8a1a821a62699ad961fa26bbee6bd6dc397c63a5c1a0f6c511f1b984",
+      "log_sha": "1f05273f3f3a5a613adb344e381229a2e2056cbc9ce3b3128d1e6d5e69e9fec1",
+      "backend": [
+        "[2026-12-28 04:39:15] DFLASH draft KV ring: on.",
+        "[2026-12-28 04:39:23 PID3397743] Load weight end. elapsed=5.04 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.",
+        "[2026-12-28 04:39:25 PID3397743] Lossless GDN tuple cache is on: (u, k, g) ring 0.159GB for 9 spec slots x 8 draft tokens.",
+        "[2026-12-28 04:39:26 PID3397743] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True",
+        "Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>"
+      ]
+    }
+  },
+  "plot_sha": "49cc8946a77226fe3dd984f01d8346e2b86bf804def090e931c4f2024bb22d4e",
+  "tools": "SGLang bc47ea1, FlashInfer 0.7.8, torch 2.14.1, RTX 5090, TP1",
+  "live": "greedy GSM8K worked examples, no prefix cache, prefill excluded, exact active BS. 96 tokens unless deep (192). Mean inter-step CUDA events between successive ends, after trimming transitions. steady_tau includes bonus, W=8.",
+  "isolated": "Disjoint synthetic requests. Native captured graph replay only. 5 warm + 16 timed per shape. T uses lossless tuple. D retains target I/O, FA4 and selector. No network, scheduler, target feature transfer or separate KV append.",
+  "reporting": "One marker per (role,L,B). Prefer longest output then smaller request cap, never fastest repeat. Full runs in curves.csv. No extrapolated BS. AR 1K BS 36 uses a padded BS 40 CUDA graph. Model outputs can differ across shapes and quantized kernels."
+}

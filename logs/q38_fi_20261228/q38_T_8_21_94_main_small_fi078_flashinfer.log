@@ -1,0 +1,75 @@
+Mon Dec 28 04:29:16 2026 GPU-04135b4f-fa07-49df-b0b6-2c2d19b47411 ['q38_flashinfer.py', 'worker', 'q38_T_8_21_94_main_small_fi078_flashinfer']
+[2026-12-28 04:29:23] Auto KV sizing off: --mem-fraction-static is set; using the fraction-based KV sizing
+[2026-12-28 04:29:23] DFLASH draft KV ring: on.
+[2026-12-28 04:29:23] --language-only is set without --encoder-urls. Encoders are expected to register dynamically via the EncoderBootstrapServer.
+[2026-12-28 04:29:23] Encoder transfer backend auto-resolved to zmq_to_scheduler for Qwen3_5ForConditionalGeneration at TP1.
+[2026-12-28 04:29:23] PyTorch 2.14.1+cu130 is built for CUDA 13.0, but SGLang and its kernel packages are built and tested with CUDA 13.4. This combination is untested. To install the tested build, add `--extra-index-url https://download.pytorch.org/whl/cu134` to the install command; see https://docs.sglang.io/docs/get-started/install#method-1-with-pip-or-uv.
+[2026-12-28 04:29:23 PID3384885] Init parallel begin.
+[2026-12-28 04:29:23 PID3384885] Init parallel ends. elapsed=0.15 s
+[transformers] Accessing `Qwen2VLImageProcessorFast` from `.models.qwen2_vl.image_processing_qwen2_vl`. Returning `Qwen2VLImageProcessor` instead. Behavior may be different and this alias will be removed in future versions.
+[2026-12-28 04:29:24 PID3384885] Multimodal data loading enabled with 16 worker threads (auto).
+[2026-12-28 04:29:25 PID3384885] Multimodal decode slots: 2 (auto).
+[2026-12-28 04:29:25 PID3384885] Linear attention kernel backend: decode=triton, prefill=triton, verify=triton
+[2026-12-28 04:29:25 PID3384885] Using ModelOptModelLoader due to ModelOpt quantization config.
+[2026-12-28 04:29:25 PID3384885] Detected ModelOpt FP8 checkpoint. The format is experimental and subject to change.
+[2026-12-28 04:29:25 PID3384885] Detected fp8 checkpoint.
+[2026-12-28 04:29:25 PID3384885] Detected fp8 checkpoint.
+[2026-12-28 04:29:25 PID3384885] Detected nvfp4 checkpoint.
+[2026-12-28 04:29:25 PID3384885] Detected nvfp4 checkpoint.
+snapshot bootstrap {'free': 33033224192, 'total': 33668857856, 'allocated': 2048, 'reserved': 2097152, 'peak': 2048}
+[2026-12-28 04:29:26 PID3384885] Memory baseline taken. mem usage=0.00 GB
+[2026-12-28 04:29:26 PID3384885] Load weight begin. avail mem=30.70 GB
+[2026-12-28 04:29:26 PID3384885] Using ModelOptModelLoader due to ModelOpt quantization config.
+[2026-12-28 04:29:26 PID3384885] ModelOptModelLoader: Loading base model...
+[2026-12-28 04:29:26 PID3384885] Model is already quantized, loading directly...
+[2026-12-28 04:29:26 PID3384885] Detected ModelOpt FP8 checkpoint. The format is experimental and subject to change.
+[2026-12-28 04:29:26 PID3384885] Detected fp8 checkpoint.
+[2026-12-28 04:29:26 PID3384885] Detected fp8 checkpoint.
+[2026-12-28 04:29:26 PID3384885] Detected nvfp4 checkpoint.
+[2026-12-28 04:29:26 PID3384885] Detected nvfp4 checkpoint.
+[2026-12-28 04:29:26 PID3384885] Multimodal attention backend not set. Use fa4.
+[2026-12-28 04:29:26 PID3384885] Using fa4 as multimodal attention backend.
+[2026-12-28 04:29:26 PID3384885] Enabled fused SiLU+mul+FP4-quant for dense MLP down_proj input.
+[2026-12-28 04:29:26 PID3384885] using attn output gate!
+Multi-thread loading shards:   0% Completed | 0/3 [00:00<?, ?it/s]Multi-thread loading shards:  33% Completed | 1/3 [00:01<00:02,  1.01s/it]Multi-thread loading shards:  67% Completed | 2/3 [00:02<00:01,  1.16s/it]Multi-thread loading shards: 100% Completed | 3/3 [00:02<00:00,  1.27it/s]Multi-thread loading shards: 100% Completed | 3/3 [00:02<00:00,  1.15it/s]
+[2026-12-28 04:29:30 PID3384885] Load weight end. elapsed=4.69 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.
+snapshot target_loaded {'free': 11807948800, 'total': 33668857856, 'allocated': 21142219264, 'reserved': 21153972224, 'peak': 21393874432}
+[2026-12-28 04:29:32 PID3384885] Reserving 0.10 GB of the KV budget for post-sizing multimodal allocations (feature-transport pools + embedding cache).
+[2026-12-28 04:29:32 PID3384885] Mamba Cache is allocated. max_mamba_cache_size: 21, conv_state size: 0.06GB, ssm_state size: 3.09GB intermediate_ssm_state_cache size: 0.00GB intermediate_conv_window_cache size: 0.20GB 
+[2026-12-28 04:29:32 PID3384885] Lossless GDN tuple cache is on: (u, k, g) ring 0.388GB for 22 spec slots x 8 draft tokens.
+[2026-12-28 04:29:32 PID3384885] Warmed fused Mamba slot copy kernel in 266.910 ms
+[2026-12-28 04:29:32 PID3384885] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 86993, K size: 2.65 GB, V size: 2.65 GB
+[2026-12-28 04:29:32 PID3384885] Memory pool end. avail mem=1.93 GB
+snapshot cache {'free': 2077163520, 'total': 33668857856, 'allocated': 30864463872, 'reserved': 30884757504, 'peak': 30864463872}
+[2026-12-28 04:29:33 PID3384885] Using hybrid linear attention backend for hybrid GDN models.
+[2026-12-28 04:29:33 PID3384885] GDN kernel dispatcher: decode=TritonGDNKernel, extend=TritonGDNKernel, verify=TritonGDNKernel packed_decode=True
+Resolved attention: <class 'sglang.srt.layers.attention.flashinfer_backend.FlashInferAttnBackend'> <class 'sglang.srt.layers.attention.linear.gdn_backend.GDNAttnBackend'>
+snapshot attention {'free': 1605304320, 'total': 33668857856, 'allocated': 31334490112, 'reserved': 31346130944, 'peak': 31334490112}
+[2026-12-28 04:29:33 PID3384885] Running FlashInfer autotune with managed cache: /home/qhhu/profile_spec/.cache/sglang-cu130/flashinfer/autotune/managed/04023d53604fb5aa
+[2026-12-28 04:29:33 PID3384885] FlashInfer autotune: dummy forward runs varied token ids in [0, 248320).
+[AutoTuner]: Tuning fp8_gemm:  89%|████████▉ | 8/9 [00:00<?, ?profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 9/9 [00:00<00:00, 13.90profile/s]
+[AutoTuner]: Tuning fp8_gemm:  89%|████████▉ | 8/9 [00:00<?, ?profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 9/9 [00:00<00:00, 18.75profile/s]
+[AutoTuner]: Tuning fp4_gemm:  89%|████████▉ | 8/9 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 9/9 [00:00<00:00,  8.54profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 9/9 [00:00<00:00,  8.53profile/s]
+[AutoTuner]: Tuning fp4_gemm:  89%|████████▉ | 8/9 [00:00<?, ?profile/s][AutoTuner]: Tuning fp4_gemm: 100%|██████████| 9/9 [00:00<00:00, 11.68profile/s]
+[AutoTuner]: Tuning fp8_gemm:  89%|████████▉ | 8/9 [00:00<?, ?profile/s][AutoTuner]: Tuning fp8_gemm: 100%|██████████| 9/9 [00:00<00:00, 17.43profile/s]
+[2026-12-28 04:29:35 PID3384885] FlashInfer autotune completed.
+[2026-12-28 04:29:35 PID3384885] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-28 04:29:35 PID3384885] Capture target verify CUDA graph begin. backend=full, num_tokens_per_req=8, avail mem=1.37 GB
+  0%|          | 0/14 [00:00<?, ?it/s]Capturing batches (bs=21 avail_mem=1.21 GB):   0%|          | 0/14 [00:00<?, ?it/s]Capturing batches (bs=21 avail_mem=1.21 GB):   7%|▋         | 1/14 [00:00<00:02,  4.95it/s]Capturing batches (bs=20 avail_mem=0.94 GB):   7%|▋         | 1/14 [00:00<00:02,  4.95it/s]Capturing batches (bs=20 avail_mem=0.94 GB):  14%|█▍        | 2/14 [00:00<00:02,  5.04it/s]Capturing batches (bs=16 avail_mem=0.93 GB):  14%|█▍        | 2/14 [00:00<00:02,  5.04it/s]Capturing batches (bs=16 avail_mem=0.93 GB):  21%|██▏       | 3/14 [00:00<00:03,  3.19it/s]Capturing batches (bs=14 avail_mem=0.91 GB):  21%|██▏       | 3/14 [00:00<00:03,  3.19it/s]Capturing batches (bs=14 avail_mem=0.91 GB):  29%|██▊       | 4/14 [00:01<00:02,  3.74it/s]Capturing batches (bs=12 avail_mem=0.91 GB):  29%|██▊       | 4/14 [00:01<00:02,  3.74it/s]Capturing batches (bs=12 avail_mem=0.91 GB):  36%|███▌      | 5/14 [00:01<00:02,  4.15it/s]Capturing batches (bs=10 avail_mem=0.89 GB):  36%|███▌      | 5/14 [00:01<00:02,  4.15it/s]Capturing batches (bs=10 avail_mem=0.89 GB):  43%|████▎     | 6/14 [00:01<00:01,  4.45it/s]Capturing batches (bs=8 avail_mem=0.86 GB):  43%|████▎     | 6/14 [00:01<00:01,  4.45it/s] Capturing batches (bs=8 avail_mem=0.86 GB):  50%|█████     | 7/14 [00:01<00:01,  4.49it/s]Capturing batches (bs=7 avail_mem=0.86 GB):  50%|█████     | 7/14 [00:01<00:01,  4.49it/s]Capturing batches (bs=7 avail_mem=0.86 GB):  57%|█████▋    | 8/14 [00:01<00:01,  4.60it/s]Capturing batches (bs=6 avail_mem=0.82 GB):  57%|█████▋    | 8/14 [00:01<00:01,  4.60it/s]Capturing batches (bs=6 avail_mem=0.82 GB):  64%|██████▍   | 9/14 [00:02<00:01,  4.69it/s]Capturing batches (bs=5 avail_mem=0.81 GB):  64%|██████▍   | 9/14 [00:02<00:01,  4.69it/s]Capturing batches (bs=5 avail_mem=0.81 GB):  71%|███████▏  | 10/14 [00:02<00:00,  4.76it/s]Capturing batches (bs=4 avail_mem=0.80 GB):  71%|███████▏  | 10/14 [00:02<00:00,  4.76it/s]Capturing batches (bs=4 avail_mem=0.80 GB):  79%|███████▊  | 11/14 [00:02<00:00,  4.88it/s]Capturing batches (bs=3 avail_mem=0.77 GB):  79%|███████▊  | 11/14 [00:02<00:00,  4.88it/s]Capturing batches (bs=3 avail_mem=0.77 GB):  86%|████████▌ | 12/14 [00:02<00:00,  4.94it/s]Capturing batches (bs=2 avail_mem=0.76 GB):  86%|████████▌ | 12/14 [00:02<00:00,  4.94it/s]Capturing batches (bs=2 avail_mem=0.76 GB):  93%|█████████▎| 13/14 [00:02<00:00,  4.59it/s]Capturing batches (bs=1 avail_mem=0.74 GB):  93%|█████████▎| 13/14 [00:02<00:00,  4.59it/s]Capturing batches (bs=1 avail_mem=0.74 GB): 100%|██████████| 14/14 [00:03<00:00,  3.45it/s]Capturing batches (bs=1 avail_mem=0.74 GB): 100%|██████████| 14/14 [00:03<00:00,  4.16it/s]
+[2026-12-28 04:29:39 PID3384885] Capture target verify CUDA graph end. bs=[1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16, 20, 21], elapsed=4.18 s, mem usage=0.64 GB, avail mem=0.73 GB.
+snapshot graphs {'free': 781123584, 'total': 33668857856, 'allocated': 31918583296, 'reserved': 32046579712, 'peak': 31989843456}
+replayed 1 4096 13.666768074035645
+replayed 2 4096 15.09984016418457
+replayed 3 4096 14.97270393371582
+replayed 4 4096 15.414799690246582
+replayed 5 4096 17.21560001373291
+replayed 6 4096 17.53916835784912
+replayed 7 4096 17.84001636505127
+replayed 8 4096 18.230735778808594
+replayed 10 4096 18.818047523498535
+replayed 12 4096 19.593728065490723
+replayed 14 4096 21.138416290283203
+replayed 16 4096 22.07897663116455
+replayed 20 4096 26.10438346862793
+replayed 21 4096 26.619487762451172
+snapshot replayed {'free': 781123584, 'total': 33668857856, 'allocated': 31918928384, 'reserved': 32046579712, 'peak': 31989843456}

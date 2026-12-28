@@ -1,0 +1,165 @@
+Mon Dec 28 04:30:40 2026 GPU-04135b4f-fa07-49df-b0b6-2c2d19b47411 ['q38_flashinfer.py', 'worker', 'q38_D_8_448_86_main_high_fi078_flashinfer']
+[2026-12-28 04:30:48] Auto KV sizing off: --mem-fraction-static is set; using the fraction-based KV sizing
+[2026-12-28 04:30:48] DFLASH draft KV ring: on.
+[2026-12-28 04:30:48] --language-only is set without --encoder-urls. Encoders are expected to register dynamically via the EncoderBootstrapServer.
+[2026-12-28 04:30:48] Encoder transfer backend auto-resolved to zmq_to_scheduler for Qwen3_5ForConditionalGeneration at TP1.
+[2026-12-28 04:30:48] PyTorch 2.14.1+cu130 is built for CUDA 13.0, but SGLang and its kernel packages are built and tested with CUDA 13.4. This combination is untested. To install the tested build, add `--extra-index-url https://download.pytorch.org/whl/cu134` to the install command; see https://docs.sglang.io/docs/get-started/install#method-1-with-pip-or-uv.
+[2026-12-28 04:30:48 PID3386691] Init parallel begin.
+[2026-12-28 04:30:48 PID3386691] Init parallel ends. elapsed=0.16 s
+[transformers] Accessing `Qwen2VLImageProcessorFast` from `.models.qwen2_vl.image_processing_qwen2_vl`. Returning `Qwen2VLImageProcessor` instead. Behavior may be different and this alias will be removed in future versions.
+[2026-12-28 04:30:49 PID3386691] Multimodal data loading enabled with 16 worker threads (auto).
+[2026-12-28 04:30:50 PID3386691] Multimodal decode slots: 2 (auto).
+[2026-12-28 04:30:50 PID3386691] Linear attention kernel backend: decode=triton, prefill=triton, verify=triton
+[2026-12-28 04:30:50 PID3386691] Using ModelOptModelLoader due to ModelOpt quantization config.
+[2026-12-28 04:30:50 PID3386691] Detected ModelOpt FP8 checkpoint. The format is experimental and subject to change.
+[2026-12-28 04:30:50 PID3386691] Detected fp8 checkpoint.
+[2026-12-28 04:30:50 PID3386691] Detected fp8 checkpoint.
+[2026-12-28 04:30:50 PID3386691] Detected nvfp4 checkpoint.
+[2026-12-28 04:30:50 PID3386691] Detected nvfp4 checkpoint.
+snapshot bootstrap {'free': 33033224192, 'total': 33668857856, 'allocated': 2048, 'reserved': 2097152, 'peak': 2048}
+[2026-12-28 04:30:51 PID3386691] Memory baseline taken. mem usage=0.00 GB
+[2026-12-28 04:30:51 PID3386691] Load weight begin. avail mem=30.70 GB
+[2026-12-28 04:30:51 PID3386691] Using ModelOptModelLoader due to ModelOpt quantization config.
+[2026-12-28 04:30:51 PID3386691] ModelOptModelLoader: Loading base model...
+[2026-12-28 04:30:51 PID3386691] Model is already quantized, loading directly...
+[2026-12-28 04:30:51 PID3386691] Detected ModelOpt FP8 checkpoint. The format is experimental and subject to change.
+[2026-12-28 04:30:51 PID3386691] Detected fp8 checkpoint.
+[2026-12-28 04:30:51 PID3386691] Detected fp8 checkpoint.
+[2026-12-28 04:30:51 PID3386691] Detected nvfp4 checkpoint.
+[2026-12-28 04:30:51 PID3386691] Detected nvfp4 checkpoint.
+[2026-12-28 04:30:51 PID3386691] Multimodal attention backend not set. Use fa4.
+[2026-12-28 04:30:51 PID3386691] Using fa4 as multimodal attention backend.
+[2026-12-28 04:30:51 PID3386691] Enabled fused SiLU+mul+FP4-quant for dense MLP down_proj input.
+[2026-12-28 04:30:51 PID3386691] using attn output gate!
+Multi-thread loading shards:   0% Completed | 0/3 [00:00<?, ?it/s]Multi-thread loading shards:  33% Completed | 1/3 [00:01<00:02,  1.12s/it]Multi-thread loading shards:  67% Completed | 2/3 [00:02<00:01,  1.28s/it]Multi-thread loading shards: 100% Completed | 3/3 [00:02<00:00,  1.16it/s]Multi-thread loading shards: 100% Completed | 3/3 [00:02<00:00,  1.04it/s]
+[2026-12-28 04:30:56 PID3386691] Load weight end. elapsed=5.28 s, type=Qwen3_5ForConditionalGeneration, quant=modelopt_mixed, quant_algo=MIXED_PRECISION, avail mem=11.00 GB, mem usage=19.70 GB.
+snapshot target_loaded {'free': 11805851648, 'total': 33668857856, 'allocated': 21143527936, 'reserved': 21156069376, 'peak': 21393874432}
+release visual.blocks 27
+release model.layers 64
+snapshot io {'free': 29432414208, 'total': 33668857856, 'allocated': 3436734976, 'reserved': 3529506816, 'peak': 21393874432}
+[2026-12-28 04:30:58 PID3386691] Memory baseline taken. mem usage=0.00 GB
+[2026-12-28 04:30:58 PID3386691] Load weight begin. avail mem=27.41 GB
+Multi-thread loading shards:   0% Completed | 0/1 [00:00<?, ?it/s]Multi-thread loading shards: 100% Completed | 1/1 [00:00<00:00,  2.83it/s]Multi-thread loading shards: 100% Completed | 1/1 [00:00<00:00,  2.83it/s]
+[2026-12-28 04:30:58 PID3386691] Load weight end. elapsed=0.45 s, type=DFlash2DraftModel, avail mem=23.76 GB, mem usage=3.65 GB.
+[2026-12-28 04:30:58 PID3386691] Initialized DFLASH draft runner. attention_backend=fa4, model=DFlash2DraftModel, block_size=8, draft_window_size=None, compact_cache=False
+[2026-12-28 04:30:58 PID3386691] DFLASH draft runner ready. mask_token=<|MASK|>, mask_token_id=248070, mask_token_id_override=248070, noise_embed_scale=1.0
+[2026-12-28 04:30:58 PID3386691] DFLASH fused KV materialization enabled. n_layers=5, num_kv_heads=8, head_dim=128
+[2026-12-28 04:30:58 PID3386691] DFlash2 fused selection disabled: requires SM100.
+snapshot draft_loaded {'free': 25405882368, 'total': 33668857856, 'allocated': 7524624384, 'reserved': 7556038656, 'peak': 21393874432}
+[2026-12-28 04:30:59 PID3386691] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 923594, K size: 8.81 GB, V size: 8.81 GB
+[2026-12-28 04:30:59 PID3386691] Memory pool end. avail mem=6.00 GB
+[2026-12-28 04:30:59 PID3386691] DFLASH draft KV ring: 2057 rows per request per rank (2057 positions), 449 req_to_token rows, draft pool 923594 rows.
+snapshot cache {'free': 6445531136, 'total': 33668857856, 'allocated': 26477634048, 'reserved': 26514292736, 'peak': 26477696512}
+[2026-12-28 04:30:59 PID3386691] Overriding draft attention backend to fa4.
+snapshot attention {'free': 6393102336, 'total': 33668857856, 'allocated': 26511256576, 'reserved': 26556235776, 'peak': 26511459840}
+[2026-12-28 04:31:00 PID3386691] DFLASH selector decode folded into the draft cuda graph (sampling_enabled=True).
+[2026-12-28 04:31:00 PID3386691] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-28 04:31:00 PID3386691] Capture draft verify CUDA graph begin. backend=full, num_tokens_per_req=8, avail mem=5.93 GB
+[2026-12-28 04:31:00 PID3386691] Draft metadata glue graph off: the attention backend declares no host-free draft prep.
+  0%|          | 0/7 [00:00<?, ?it/s]Capturing batches (bs=448 avail_mem=2.46 GB):   0%|          | 0/7 [00:00<?, ?it/s]Capturing batches (bs=448 avail_mem=2.46 GB):  14%|█▍        | 1/7 [00:01<00:07,  1.33s/it]Capturing batches (bs=384 avail_mem=0.83 GB):  14%|█▍        | 1/7 [00:01<00:07,  1.33s/it][rank0]:[W1228 04:31:02.623203743 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 11468800, total: 33668857856).
+[rank0]:[W1228 04:31:02.666910854 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 11468800, total: 33668857856).
+Capturing batches (bs=384 avail_mem=0.83 GB):  14%|█▍        | 1/7 [00:01<00:08,  1.39s/it]
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 695, in __init__
+[rank0]:     self.capture()
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1354, in capture
+[rank0]:     self._capture()
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1431, in _capture
+[rank0]:     self._capture_one_stream()
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1486, in _capture_one_stream
+[rank0]:     self.capture_one_shape(
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1624, in capture_one_shape
+[rank0]:     capture_with_flashinfer_replay(
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/flashinfer_autotune.py", line 465, in capture_with_flashinfer_replay
+[rank0]:     capture()
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner_backend/full_cuda_graph_backend.py", line 234, in capture_one
+[rank0]:     output = forward_fn()
+[rank0]:              ^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1591, in run_once
+[rank0]:     self._run_capture_tail_hooks(out, forward_batch, num_tokens)
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 1698, in _run_capture_tail_hooks
+[rank0]:     capture_hook(self, out, forward_batch, num_tokens)
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/draft_worker_common.py", line 209, in capture_hook
+[rank0]:     draft_sampler(
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/dflash_worker_v2.py", line 523, in __call__
+[rank0]:     candidate_ids, scores = _selector_lattice(self.draft_model, hs, block_ids[:, 0])
+[rank0]:                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/configs/model_execution.py", line 308, in wrapper
+[rank0]:     return fn(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/dflash_worker_v2.py", line 400, in _selector_lattice
+[rank0]:     candidate_ids, unary_logits = draft_model.compute_candidates(
+[rank0]:                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/models/dflash.py", line 2559, in compute_candidates
+[rank0]:     ids, vals, _ = candidate_topk(
+[rank0]:                    ^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/dflash_candidate_topk.py", line 210, in candidate_topk
+[rank0]:     logits = _project_candidate_logits(
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/dflash_candidate_topk.py", line 91, in _project_candidate_logits
+[rank0]:     logits = lm_head.quant_method.apply(lm_head, hidden, None).contiguous()
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/layers/quantization/modelopt_quant.py", line 2384, in apply
+[rank0]:     out = fp4_gemm(
+[rank0]:           ^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/utils/custom_op.py", line 189, in call
+[rank0]:     return op_func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/layers/quantization/modelopt_quant.py", line 174, in fp4_gemm
+[rank0]:     return flashinfer_fp4_gemm(
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/fi/flashinfer/utils.py", line 1817, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/fi/flashinfer/api_logging.py", line 2379, in _auto_dump_wrapper
+[rank0]:     return _inner(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/fi/flashinfer/gemm/gemm_base.py", line 11989, in mm_fp4
+[rank0]:     out = torch.empty(
+[rank0]:           ^^^^^^^^^^^^
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.24 GiB. GPU 0 has a total capacity of 31.36 GiB of which 770.94 MiB is free. Including non-PyTorch memory, this process has 30.60 GiB memory in use. Of the allocated memory 29.87 GiB is allocated by PyTorch, with 1.51 GiB allocated in private pools (e.g., CUDA Graphs), and 60.15 MiB is reserved by PyTorch but unallocated.
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/qhhu/profile_spec/scripts/experiments/q38_flashinfer.py", line 106, in <module>
+[rank0]:     work(sys.argv[2])
+[rank0]:   File "/home/qhhu/profile_spec/scripts/experiments/q38_flashinfer.py", line 61, in work
+[rank0]:     h.work(tag)
+[rank0]:   File "/home/qhhu/profile_spec/scripts/experiments/hybrid_refresh.py", line 181, in work
+[rank0]:     return hybrid_roles.work(m)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/scripts/experiments/hybrid_roles.py", line 297, in work
+[rank0]:     sc.Scheduler(args, ports)
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/managers/scheduler.py", line 767, in __init__
+[rank0]:     self.init_model_worker()
+[rank0]:   File "/home/qhhu/profile_spec/.venv-sglang/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+[rank0]:     return func(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/scripts/experiments/hybrid_roles.py", line 180, in init
+[rank0]:     unit.init_cuda_graphs()
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/speculative/dflash_worker_v2.py", line 1447, in init_cuda_graphs
+[rank0]:     self._draft_worker.init_cuda_graphs(
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/managers/tp_worker.py", line 491, in init_cuda_graphs
+[rank0]:     self.model_runner.init_cuda_graphs(
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/model_runner.py", line 402, in wrapper
+[rank0]:     return method(self, *args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/model_runner.py", line 1545, in init_cuda_graphs
+[rank0]:     capture = capture_cuda_graphs(
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py", line 494, in capture_cuda_graphs
+[rank0]:     decode_runner = capture_decode_graph(
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/model_runner_components/cuda_graph_setup.py", line 889, in capture_decode_graph
+[rank0]:     runner = GraphRunnerCls(model_runner)
+[rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/srt/model_executor/runner/decode_cuda_graph_runner.py", line 697, in __init__
+[rank0]:     raise Exception(
+[rank0]: Exception: Capture cuda graph failed: CUDA out of memory. Tried to allocate 1.24 GiB. GPU 0 has a total capacity of 31.36 GiB of which 770.94 MiB is free. Including non-PyTorch memory, this process has 30.60 GiB memory in use. Of the allocated memory 29.87 GiB is allocated by PyTorch, with 1.51 GiB allocated in private pools (e.g., CUDA Graphs), and 60.15 MiB is reserved by PyTorch but unallocated.
+[rank0]: Possible solutions:
+[rank0]: 1. set --mem-fraction-static to a smaller value (e.g., 0.8 or 0.7)
+[rank0]: 2. set --cuda-graph-max-bs-decode to a smaller value (e.g., 16)
+[rank0]: 3. disable decode CUDA graph by --cuda-graph-backend-decode=disabled. (Not recommended. Huge performance loss)
+[rank0]: Open an issue on GitHub https://github.com/sgl-project/sglang/issues/new/choose 
+

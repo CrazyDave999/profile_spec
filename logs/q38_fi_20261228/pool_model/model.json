@@ -1,0 +1,17 @@
+{
+  "assumptions": [
+    "Graph service only, greedy W8, homogeneous prompt length, steady closed decode, 7 T and 1 D.",
+    "Resident requests per T capped by maximum measured isolated verify batch. One D ring per resident. One round in flight per request.",
+    "One draft per verify. No sampling, separate append, transfer, prefill, queue jitter, output length or scheduling overhead modeled.",
+    "Linear interpolates graph time between real points. Pad charges the next measured graph bucket without allocating new resident requests.",
+    "Grid search over all uniform T batch sizes and partitions of seven workers into fixed groups. DBO uses two disjoint batches per T.",
+    "Capacity rows are bounds, not schedules. No-prediction bound uses dual weights on device and resident service time.",
+    "Conversion uses measured steady tokens per request-round at best live serial throughput. Cohort tau is sensitivity only. Compare with 8 times the measured live serial rate."
+  ],
+  "source_hashes": {
+    "scripts/analysis/q38_pool_bounds.py": "d8753c496643a6ab3d45eee09a00186ff3e228a090bd81ae8e93f609cbb93cd9",
+    "scripts/analysis/sync_pool_sim.py": "8af783e19c14974c46d07f57e30caa9b6b6164a49a50b99aa85eb1b978d39a22",
+    "logs/q38_fi_20261228/summary.csv": "85cf4e8ef460c1053dcf1301a301c9979cd3cf47ae162f54ca792f4351ee466b",
+    "logs/q38_fi_20261228/plotted.csv": "89dad1397ebd066a3d9c963f2e1b3ac3113f849a010a88eb65cee3cffac9da34"
+  }
+}

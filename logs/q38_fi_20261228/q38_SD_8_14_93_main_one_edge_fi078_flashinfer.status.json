@@ -1,0 +1,16 @@
+{
+  "state": "done",
+  "time": 1798433076.768991,
+  "uuid": "GPU-449e057b-787e-b46a-7a4c-727bfe1bd515",
+  "pid": 3406518,
+  "watcher": 3404462,
+  "job": [
+    "q38_flashinfer.py",
+    "worker",
+    "q38_SD_8_14_93_main_one_edge_fi078_flashinfer"
+  ],
+  "prior_empty_checks": 6,
+  "replacement_watcher": 3407675,
+  "ended": 1798433128.2952363,
+  "note": "Original supervisor terminated. Confirmed worker by session ID and checked for foreign GPU PIDs again until exit. No subprocess return code available."
+}

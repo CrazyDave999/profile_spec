@@ -1,0 +1,15 @@
+{
+  "state": "done",
+  "time": 1798433013.7998667,
+  "uuid": "GPU-04135b4f-fa07-49df-b0b6-2c2d19b47411",
+  "pid": 3404773,
+  "watcher": 3404462,
+  "job": [
+    "q38_flashinfer.py",
+    "worker",
+    "q38_SD_8_16_93_main_one_edge_deep_pad_fi078_flashinfer"
+  ],
+  "prior_empty_checks": 6,
+  "ended": 1798433062.0737526,
+  "code": 0
+}

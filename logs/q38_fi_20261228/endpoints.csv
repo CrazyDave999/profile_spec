@@ -1,0 +1,41 @@
+model,mode,context,tag,measured_max,request_cap,kv_limit,limiter
+q38,AR,1024,q38_AR_1_41_94_main_one_fi078_flashinfer,41,41,43,request cap
+q38,SD,1024,q38_SD_8_16_93_main_one_edge_deep_pad_fi078_flashinfer,16,16,19,request cap
+q38,SD,1024,q38_SD_8_16_93_main_one_fi078_flashinfer,12,16,19,request cap + grid or sample count
+q38,T,1024,q38_T_8_38_94_main_one_fi078_flashinfer,38,38,38,request cap
+q38,D,1024,q38_D_8_128_86_main_wide_fi078_flashinfer,128,128,129,request cap
+q38,D,1024,q38_D_8_416_86_main_wide_high_fi078_flashinfer,416,416,417,request cap
+q38,AR,4096,q38_AR_1_12_92_main_fi078_flashinfer,12,12,25,request cap
+q38,AR,4096,q38_AR_1_13_94_main_short_edge_fi078_flashinfer,13,13,27,request cap
+q38,AR,4096,q38_AR_1_22_94_main_small_edge_fi078_flashinfer,22,22,22,request cap
+q38,SD,4096,q38_SD_8_10_93_main_small_edge_deep_pad_fi078_flashinfer,10,10,10,request cap
+q38,SD,4096,q38_SD_8_10_93_main_small_fill_fi078_flashinfer,8,10,10,request cap + grid or sample count
+q38,SD,4096,q38_SD_8_6_92_main_fi078_flashinfer,6,6,12,request cap
+q38,SD,4096,q38_SD_8_7_94_main_short_edge_fi078_flashinfer,7,7,13,request cap
+q38,T,4096,q38_T_8_12_92_main_fi078_flashinfer,12,12,24,request cap
+q38,T,4096,q38_T_8_13_94_main_short_fi078_flashinfer,13,13,26,request cap
+q38,T,4096,q38_T_8_21_94_main_small_fi078_flashinfer,21,21,21,request cap
+q38,D,4096,q38_D_8_128_86_main_fi078_flashinfer,128,128,129,request cap
+q38,D,4096,q38_D_8_416_86_main_high_fi078_flashinfer,416,416,417,request cap
+q38,AR,8192,q38_AR_1_12_92_main_fi078_flashinfer,12,12,12,request cap
+q38,AR,8192,q38_AR_1_13_94_main_short_edge_fi078_flashinfer,13,13,13,request cap
+q38,SD,8192,q38_SD_8_6_92_main_fi078_flashinfer,6,6,6,request cap
+q38,SD,8192,q38_SD_8_7_94_main_short_edge_fi078_flashinfer,7,7,7,request cap
+q38,T,8192,q38_T_8_12_92_main_fi078_flashinfer,12,12,12,request cap
+q38,T,8192,q38_T_8_13_94_main_short_fi078_flashinfer,13,13,13,request cap
+q38,D,8192,q38_D_8_128_86_main_fi078_flashinfer,128,128,129,request cap
+q38,D,8192,q38_D_8_416_86_main_high_fi078_flashinfer,416,416,417,request cap
+q38,AR,16384,q38_AR_1_12_92_main_fi078_flashinfer,6,12,6,KV budget
+q38,AR,16384,q38_AR_1_8_94_main_long_edge_fi078_flashinfer,7,8,7,KV budget
+q38,SD,16384,q38_SD_8_4_94_main_long_edge_fi078_flashinfer,4,4,4,request cap
+q38,SD,16384,q38_SD_8_6_92_main_fi078_flashinfer,3,6,3,KV budget
+q38,T,16384,q38_T_8_12_92_main_fi078_flashinfer,6,12,6,KV budget
+q38,T,16384,q38_T_8_8_94_main_long_fi078_flashinfer,7,8,7,KV budget
+q38,T,16384,q38_T_8_8_94_main_long_repeat_fi078_flashinfer,7,8,7,KV budget
+q38,D,16384,q38_D_8_128_86_main_fi078_flashinfer,128,128,129,request cap
+q38,D,16384,q38_D_8_416_86_main_high_fi078_flashinfer,416,416,417,request cap
+q38,AR,32768,q38_AR_1_4_94_main_xl_fi078_flashinfer,4,4,4,request cap
+q38,SD,32768,q38_SD_8_2_93_main_xl_fi078_flashinfer,2,2,2,request cap
+q38,T,32768,q38_T_8_4_94_main_xl_fi078_flashinfer,4,4,4,request cap
+q38,D,32768,q38_D_8_128_86_main_wide_fi078_flashinfer,128,128,129,request cap
+q38,D,32768,q38_D_8_416_86_main_wide_high_fi078_flashinfer,416,416,417,request cap

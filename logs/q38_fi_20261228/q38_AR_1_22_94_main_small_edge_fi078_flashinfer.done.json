@@ -1,0 +1,98 @@
+{
+  "host": "x5",
+  "uuid": "GPU-04135b4f-fa07-49df-b0b6-2c2d19b47411",
+  "source": "1ba4de6d05d8032350f45526a376a180ca4431a982eec4dec6e71692bd0d8f1c",
+  "JetSpec": "673267e4faba71a63099c258f0802c2f3aa44f8e",
+  "model": "q38",
+  "mode": "AR",
+  "width": 1,
+  "tag": "q38_AR_1_22_94_main_small_edge_fi078_flashinfer",
+  "runner": "a1cc33e41f18a15760ff0e7356da8ee1a0985bf0a331fb4d7a9e1f85d8d06ae3",
+  "args": {
+    "model_path": "/home/qhhu/models/q38-nvfp4",
+    "attention_backend": "flashinfer",
+    "mem_fraction_static": 0.94,
+    "max_running_requests": 22,
+    "context_length": 4608,
+    "cuda_graph_max_bs_decode": 22,
+    "cuda_graph_bs_decode": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      16,
+      20,
+      22
+    ],
+    "encoder_bootstrap_port": 0,
+    "disable_radix_cache": true,
+    "log_level": "info",
+    "cuda_graph_backend_prefill": "disabled",
+    "chunked_prefill_size": 512,
+    "random_seed": 42,
+    "language_only": true
+  },
+  "contexts": [
+    4096
+  ],
+  "loaded": "/home/qhhu/profile_spec/profiles/q38_state_20261227/sg/python/sglang/__init__.py",
+  "corpus": "88143b71490cb89cd7af43c7bdebb72993ab04e1bdd6ad5ac261b6a43a124c5e",
+  "commit": "bc47ea1aa125e400342095b3cf0e6f550b9614f2",
+  "dependencies": {
+    "dflash2_long": "d73fb85e8dee35c8be659002676749cd97b557125a50ade8c73864b05bc9a779",
+    "nt_curve": "1ba4de6d05d8032350f45526a376a180ca4431a982eec4dec6e71692bd0d8f1c",
+    "nt_night": "1f78acd703939fa620a1d7dba4804bb414a1c944c2ec0cff1fe7f8ecb1c01b36",
+    "nt_context": "35f2c479948bb35c0cb3371994c10c973e5a37b3c63b5de97f5f69c22c1c0d61",
+    "sync_pool_native": "740f52c20275e806647530904610c50a2009f66420c29eac516d4682684149c6",
+    "q38_state_check": "4c9f3c46e07e87d8566bdce694ec8dabae4cc0ad9a7452c4b408f3ef970e909e",
+    "nt_matrix": "8b68a0c724426e68fd260d9d5c7eb7dee22715513ef7db57e378b38836c6e690"
+  },
+  "warm": 2,
+  "generated": 96,
+  "greedy": true,
+  "ignore_eos": true,
+  "repo_pin": "27aedf7f93cc7ac3bff43e7150e42a3c0baa6957",
+  "SGLang": "bc47ea1aa125e400342095b3cf0e6f550b9614f2",
+  "input_sha": "0590debe779b10efa2c130cb3c276e0156701fcfe6cda3df2217381a3b7e96a3",
+  "memory": {
+    "pool": 94296,
+    "backends": [
+      "<class 'sglang.srt.layers.attention.hybrid_linear_attn_backend.HybridLinearAttnBackend'>"
+    ],
+    "free": 1004929024,
+    "reserved": 31828475904
+  },
+  "cells": [
+    [
+      4096,
+      22,
+      0
+    ]
+  ],
+  "limits": {
+    "4096": 22
+  },
+  "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    12,
+    14,
+    16,
+    20,
+    22
+  ]
+}

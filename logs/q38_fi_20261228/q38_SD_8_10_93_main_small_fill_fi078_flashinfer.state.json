@@ -1,0 +1,116 @@
+{
+  "pool_type": "<class 'sglang.srt.mem_cache.memory_pool.MambaPool'>",
+  "req_type": "<class 'sglang.srt.mem_cache.memory_pool.HybridReqToTokenPool'>",
+  "req_fields": [
+    "size",
+    "_alloc_size",
+    "device",
+    "req_to_token",
+    "free_slots",
+    "req_generation",
+    "_aux_cache",
+    "mamba_post_capture",
+    "mamba_min_slots",
+    "mamba_ping_pong_track_buffer_size",
+    "mamba_initial_tracking_slots",
+    "enable_mamba_extra_buffer",
+    "enable_mamba_extra_buffer_lazy",
+    "enable_memory_saver",
+    "start_layer",
+    "ple_window_cache",
+    "state",
+    "mamba_backing",
+    "req_index_to_mamba_index_mapping"
+  ],
+  "kv_type": "<class 'sglang.srt.mem_cache.memory_pool.HybridLinearKVPool'>",
+  "alloc_type": "<class 'sglang.srt.mem_cache.allocator.token.TokenToKVPoolAllocator'>",
+  "sampler": "<class 'sglang.srt.speculative.dflash_worker_v2._SelectorDraftSampler'>",
+  "replay": false,
+  "state": {
+    "conv": [
+      {
+        "shape": [
+          48,
+          11,
+          10240,
+          3
+        ],
+        "dtype": "torch.bfloat16",
+        "bytes": 32440320,
+        "storage": 32440320
+      }
+    ],
+    "temporal": {
+      "shape": [
+        48,
+        11,
+        48,
+        128,
+        128
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1660944384,
+      "storage": 1660944384
+    },
+    "replayssm_d": null,
+    "replayssm_k": null,
+    "replayssm_g": null,
+    "replayssm_rawv": null,
+    "replayssm_rawk": null,
+    "replayssm_beta": null,
+    "replayssm_cursor": null,
+    "intermediate_ssm": null,
+    "intermediate_conv_window": [
+      {
+        "shape": [
+          48,
+          11,
+          8,
+          10240,
+          3
+        ],
+        "dtype": "torch.bfloat16",
+        "bytes": 259522560,
+        "storage": 108134400
+      }
+    ],
+    "intermediate_ssm_u": {
+      "shape": [
+        48,
+        11,
+        8,
+        48,
+        128
+      ],
+      "dtype": "torch.float32",
+      "bytes": 103809024,
+      "storage": 103809024
+    },
+    "intermediate_ssm_k": {
+      "shape": [
+        48,
+        11,
+        8,
+        48,
+        128
+      ],
+      "dtype": "torch.float32",
+      "bytes": 103809024,
+      "storage": 103809024
+    },
+    "intermediate_ssm_g": {
+      "shape": [
+        48,
+        11,
+        8,
+        48
+      ],
+      "dtype": "torch.float32",
+      "bytes": 811008,
+      "storage": 811008
+    }
+  },
+  "max_bs": 10,
+  "target_pool": 43142,
+  "draft_pool": 43142
+}
